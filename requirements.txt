@@ -1,0 +1,10 @@
+# RenderCV Auto-Adjust & API Dependencies
+
+# Core CV rendering
+rendercv>=2.3
+
+# API Server (optional - only needed if using cv_api.py)
+fastapi>=0.100.0
+uvicorn>=0.23.0
+python-multipart>=0.0.6
+pydantic>=2.0.0

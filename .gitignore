@@ -1,0 +1,28 @@
+# RenderCV Project
+
+# Personal CV files (contain personal info)
+Madhan_Vemana_Karunakar_CV*.yaml
+*.yaml.backup
+
+# Generated output
+rendercv_output/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.temp

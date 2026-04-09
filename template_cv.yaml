@@ -1,0 +1,116 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.3/schema.json
+# pdf_name: Role_CompanyName
+
+cv:
+  name: Your Full Name
+  location: City, State
+  email: your.email@example.com
+  phone: +1 123 456 7890
+  website: https://yourwebsite.com
+  social_networks:
+    - network: LinkedIn
+      username: your-linkedin-username
+  sections:
+    summary:
+      - "Professional summary describing your expertise, key achievements, and career focus. Keep it concise and impactful."
+
+    experience:
+      - company: Company Name
+        position: Your Position
+        start_date: 2024-01
+        end_date: present
+        location: City, State
+        highlights:
+          - "Achievement or responsibility with quantifiable results"
+          - "Another key accomplishment demonstrating your impact"
+          - "Technical skills or tools used in this role"
+
+      - company: Previous Company
+        position: Previous Role
+        start_date: 2022-06
+        end_date: 2023-12
+        location: City, State
+        highlights:
+          - "Description of your work and achievements"
+
+    projects:
+      - name: Project Name
+        start_date: 2024-01
+        end_date: 2024-06
+        highlights:
+          - "Key feature or technology used"
+          - "Impact or results achieved"
+
+    skills:
+      - label: Programming
+        details: Python, SQL, JavaScript, etc.
+      - label: Tools & Frameworks
+        details: Docker, AWS, React, etc.
+      - label: Databases
+        details: PostgreSQL, MongoDB, etc.
+
+    education:
+      - institution: University Name
+        area: Field of Study
+        degree: Bachelor's/Master's
+        grade: "GPA: 3.80/4"
+        start_date: 2020-09
+        end_date: 2024-05
+        location: City, State
+
+    publications:
+      - title: Publication Title
+        authors: []
+        summary: Brief description of the publication
+        journal: Journal Name
+        date: 2024-01
+
+    certifications:
+      - bullet: "Certification Name: Issuing Organization"
+
+design:
+  theme: sb2nov
+  page:
+    size: a4
+    top_margin: 1.1cm
+    bottom_margin: 1.1cm
+    left_margin: 1.1cm
+    right_margin: 1.1cm
+    show_page_numbering: false
+    show_last_updated_date: false
+  text:
+    font_family: Times New Roman
+    font_size: 9pt
+    leading: 0.55em
+    alignment: justified
+  header:
+    name_font_size: 20pt
+    name_bold: true
+    use_icons_for_connections: true
+    use_urls_as_placeholders_for_connections: true
+    make_connections_links: true
+    alignment: center
+  section_titles:
+    type: with-full-line
+    font_size: 1.1em
+    bold: true
+  entries:
+    vertical_space_between_entries: 0.6em
+  highlights:
+    bullet: "•"
+    vertical_space_between_highlights: 0.1cm
+  entry_types:
+    education_entry:
+      main_column_first_row_template: |-
+        **INSTITUTION**
+        *DEGREE in AREA* (GRADE)
+    publication_entry:
+      main_column_second_row_without_url_template: |-
+        SUMMARY
+        JOURNAL
+
+locale:
+  language: en
+  phone_number_format: national
+  date_template: MONTH_ABBREVIATION YEAR
+  present: present
